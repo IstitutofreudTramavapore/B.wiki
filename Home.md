@@ -1,0 +1,7 @@
+![laboratorio N2 - 1](https://github.com/IstitutofreudTramavapore/B/assets/145658433/c95c0b94-e65b-4b10-9707-61931538c00b)
+![laboratorio N2 - 2](https://github.com/IstitutofreudTramavapore/B/assets/145658433/0c70b8a8-df34-4f01-b61c-0119cf56597a)
+![laboratorio N2 - 3](https://github.com/IstitutofreudTramavapore/B/assets/145658433/1f6896df-2a9f-4630-86ff-21278853aae2)
+![laboratorio N2 - 4](https://github.com/IstitutofreudTramavapore/B/assets/145658433/317dcfa0-5650-46fe-ba01-ef8ad2fa65a9)
+![laboratorio N2 - 5](https://github.com/IstitutofreudTramavapore/B/assets/145658433/c9682b91-d43c-4134-80b4-6808a124b470)
+![laboratorio N2 - 6](https://github.com/IstitutofreudTramavapore/B/assets/145658433/20421a07-adcb-4ee0-b261-3f80fd9ef102)
+![laboratorio N2 - 7](https://github.com/IstitutofreudTramavapore/B/assets/145658433/723311e6-8954-4c65-83e6-5666a2645004)
